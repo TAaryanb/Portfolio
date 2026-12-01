@@ -57,6 +57,6 @@ export const CONTACT = {
 };
 
 export const SOCIALS = {
-  linkedin: "https://linkedin.com/in/USERNAME",
-  github: "https://github.com/USERNAME",
+  linkedin: "https://linkedin.com/in/YOUR-LINKEDIN-HANDLE",
+  github: "https://github.com/TAaryanb",
 };
