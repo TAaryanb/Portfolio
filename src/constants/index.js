@@ -57,6 +57,6 @@ export const CONTACT = {
 };
 
 export const SOCIALS = {
-  linkedin: "https://linkedin.com/in/YOUR-LINKEDIN-HANDLE",
-  github: "https://github.com/TAaryanb",
+  linkedin: "https://linkedin.com/in/aryan-bhavsar-352500189",
+  github: "https://github.com/TAaryanb/TAaryanb",
 };
