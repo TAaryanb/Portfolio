@@ -30,6 +30,10 @@ const Contact = () => {
         >
           {CONTACT.email}
         </motion.a>
+        <p className="mt-16 text-sm italic text-neutral-500">
+          &ldquo;Be thou erect, or be made erect.&rdquo;
+          <span className="not-italic"> — Marcus Aurelius</span>
+        </p>
       </div>
     </div>
   );
