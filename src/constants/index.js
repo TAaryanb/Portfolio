@@ -12,14 +12,14 @@ Outside of pipelines I work in Python, SQL and R, build front-ends in React and 
 
 export const EXPERIENCES = [
   {
-    year: "Summer 2025",
+    year: "Summer 2026",
     role: "Data Science Intern",
     company: "Tata Motors Limited",
     description: `Built an AI-driven newspaper intelligence system for automobile market analysis. Automated the daily collection of multilingual newspaper PDFs, detected advertisement pages using an OCR and keyword-scoring pass, translated non-English content, and extracted structured advertisement data — OEM, model, dealer, offers, exchange bonus and geography — using a vision language model with strict grounding constraints. Replaced a manual read-and-record workflow.`,
     technologies: ["Python", "Playwright", "EasyOCR", "Transformers", "Gemini Vision"],
   },
   {
-    year: "2025",
+    year: "2026",
     role: "Competitive Intelligence Pipelines",
     company: "Client work",
     description: `Designed and shipped two production scrapers. The first collected automotive ad-library data across three vehicle models and thirty Indian cities, with regex-grounded field extraction, multi-key LLM failover and SQLite deduplication. The second mined public ownership reviews with full checkpoint-and-resume support, cookie session management and a genuine-review classifier, feeding a pain-point analysis over 1,415 reviews across four competing models.`,
