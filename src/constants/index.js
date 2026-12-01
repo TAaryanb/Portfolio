@@ -52,8 +52,8 @@ export const PROJECTS = [
 ];
 
 export const CONTACT = {
-  location: "India",
-  email: "bhavsaraaryan80@gmail.com",
+  location: "Pune, Maharashtra, India",
+  email: "+91 8600846474 | bhavsaraaryan80@gmail.com",
 };
 
 export const SOCIALS = {
